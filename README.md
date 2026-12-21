@@ -173,7 +173,11 @@ the-bimo-project/
 
 ## Current Project Status
 
-**Version 1.1.0 (Stable).** Bimo walks omnidirectionally with a stable CPG model. Sim-to-real works for the RL walking policy (forward walking). The project is in **pre-order** status. Kits ship once the pre-order threshold is reached, followed by CE/FCC certification and fulfillment.
+**- Version 1.1.0 (Stable):** Bimo walks omnidirectionally with a stable CPG model. Sim-to-real works for the RL walking policy (forward walking).
+
+**- Purchases:** currently available as a **pre-order**. Shipments expected in **February 2027**. 
+
+**- Latest News:** the kit is currently in a certification lab being tested for FCC and CE compliance.
 
 ---
 
